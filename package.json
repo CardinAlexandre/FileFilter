@@ -3,7 +3,7 @@
   "displayName": "File Filter",
   "description": "Adds a button to the Explorer to open the file search widget (same as Ctrl+Alt+F).",
   "version": "0.0.1",
-  "publisher": "your-publisher-id",
+  "publisher": "TurboBaguette",
   "license": "MIT",
   "engines": {
     "vscode": "^1.80.0"
