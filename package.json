@@ -1,0 +1,34 @@
+{
+  "name": "file-filter",
+  "displayName": "File Filter",
+  "description": "Adds a button to the Explorer to open the file search widget (same as Ctrl+Alt+F).",
+  "version": "0.0.1",
+  "publisher": "your-publisher-id",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      {
+        "command": "fileFilter.find",
+        "title": "Find in Explorer",
+        "icon": "$(search)"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "fileFilter.find",
+          "when": "view == workbench.explorer.fileView",
+          "group": "navigation@0"
+        }
+      ]
+    }
+  }
+}
