@@ -1,4 +1,4 @@
-# File Filter
+# Explorer Find Button
 
 Adds a search button to the title bar of the VS Code Explorer.
 Clicking it opens the file tree find/filter widget, just like the `Ctrl+Alt+F` shortcut.
@@ -7,10 +7,10 @@ Clicking it opens the file tree find/filter widget, just like the `Ctrl+Alt+F` s
 
 ```powershell
 npx @vscode/vsce package
-code --install-extension file-filter-0.0.1.vsix
+code --install-extension explorer-find-button-0.0.1.vsix
 ```
 
-Or, without packaging: copy this folder to `%USERPROFILE%\.vscode\extensions\<publisher>.file-filter-0.0.1` and restart VS Code.
+Or, without packaging: copy this folder to `%USERPROFILE%\.vscode\extensions\<publisher>.explorer-find-button-0.0.1` and restart VS Code.
 
 ## Development
 
