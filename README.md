@@ -1,4 +1,4 @@
-# Explorer Find Button
+# Explorer Search Button
 
 **Search for a file in the VS Code Explorer with one click.** VS Code already has this search, but only behind a shortcut (`Ctrl+Alt+F`). This extension adds the missing button.
 
@@ -6,10 +6,10 @@
 
 ## Install
 
-[Get it on the Marketplace](https://marketplace.visualstudio.com/items?itemName=AlexandreCardin.explorer-find-button), or run:
+[Get it on the Marketplace](https://marketplace.visualstudio.com/items?itemName=AlexandreCardin.explorer-search-button), or run:
 
 ```bash
-code --install-extension AlexandreCardin.explorer-find-button
+code --install-extension AlexandreCardin.explorer-search-button
 ```
 
 The button appears when you hover over the Explorer. To only show the matching files, use the filter icon next to the search field.

@@ -1,6 +1,6 @@
 {
-  "name": "explorer-find-button",
-  "displayName": "Explorer Find Button",
+  "name": "explorer-search-button",
+  "displayName": "Explorer Search Button",
   "description": "Adds a button to the Explorer to open the file search widget (same as Ctrl+Alt+F).",
   "version": "0.0.2",
   "publisher": "AlexandreCardin",
