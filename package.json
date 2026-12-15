@@ -2,7 +2,7 @@
   "name": "explorer-find-button",
   "displayName": "Explorer Find Button",
   "description": "Adds a button to the Explorer to open the file search widget (same as Ctrl+Alt+F).",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "TurboBaguette",
   "license": "MIT",
   "repository": {
