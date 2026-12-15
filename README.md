@@ -1,17 +1,31 @@
 # Explorer Find Button
 
-Adds a search button to the title bar of the VS Code Explorer.
-Clicking it opens the file tree find/filter widget, just like the `Ctrl+Alt+F` shortcut.
+**Search for a file in the VS Code Explorer with one click.** VS Code already has this search, but only behind a shortcut (`Ctrl+Alt+F`). This extension adds the missing button.
 
-## Local installation
+![Clicking the search button in the Explorer, then typing "cart" to highlight the matching files](docs/demo.gif)
 
-```powershell
-npx @vscode/vsce package
-code --install-extension explorer-find-button-0.0.1.vsix
+## Install
+
+[Get it on the Marketplace](https://marketplace.visualstudio.com/items?itemName=TurboBaguette.explorer-find-button), or run:
+
+```bash
+code --install-extension TurboBaguette.explorer-find-button
 ```
 
-Or, without packaging: copy this folder to `%USERPROFILE%\.vscode\extensions\<publisher>.explorer-find-button-0.0.1` and restart VS Code.
+The button appears when you hover over the Explorer. To only show the matching files, use the filter icon next to the search field.
+
+## How it works
+
+The extension has no dependency and collects no data. It only runs two built-in VS Code commands: one focuses the Explorer, the other opens its search field.
 
 ## Development
 
-Open this folder in VS Code and press `F5` to launch a test window.
+Open this folder in VS Code and press `F5` to launch a test window. To build the package:
+
+```bash
+npx @vscode/vsce package
+```
+
+## License
+
+[MIT](LICENSE)
